@@ -98,7 +98,7 @@ var pl;
 		set_style( styles["error"], "border-color", "#881717" );
 		set_style( styles["error"], "font-color", "#881717" );
 		// Get parent node
-		parent = thread.points[0];
+		var parent = thread.points[0];
 		if(typeof parent === "undefined")
 			return;
 		// Get answer states
